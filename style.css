@@ -1,0 +1,47 @@
+body {
+    direction: rtl;
+    font-family: 'Tahoma', sans-serif;
+}
+
+/* خلفية بنفسجية متدرجة مع لمعة */
+.custom-bg {
+    background: linear-gradient(135deg, #5b0eeb, #8e2de2);
+    overflow: hidden;
+    position: relative;
+}
+
+/* تأثير رموز $ المتحركة */
+.custom-bg::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background-image: radial-gradient(rgba(255,255,255,0.08) 2px, transparent 2px);
+    background-size: 50px 50px;
+    animation: movePattern 20s linear infinite;
+}
+
+@keyframes movePattern {
+    0% { transform: translate(0,0); }
+    100% { transform: translate(50px,50px); }
+}
+
+/* بطاقة أنيقة مع تأثير */
+.card {
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+/* حركة دخول البطاقة */
+.animate-card {
+    animation: fadeInUp 1s ease forwards;
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البروفايل</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="total.css">
+</head>
+<body>
+    <div class="shape"></div>
+    <div class="shape"></div>
+    <div class="shape"></div>
+
+    <nav class="navbar navbar-dark bg-transparent p-3">
+        <div class="container-fluid justify-content-between">
+            <span class="navbar-brand fw-bold">البروفايل</span>
+            <button id="logoutBtn" class="btn btn-light btn-sm fw-bold">
+                🚪 تسجيل خروج
+            </button>
+        </div>
+    </nav>
+
+    <div class="container text-center text-white mt-5">
+        <img id="profilePic" src="https://via.placeholder.com/150" 
+             class="rounded-circle border border-3 border-light mb-3" width="150" height="150">
+        <div class="mt-3">
+            <h3 id="profileName">الاسم</h3>
+            <p id="profileCountry">البلد: -</p>
+            <p id="profileExp">سنوات الخبرة: -</p>
+            <p id="profileTelegram">تيليجرام: -</p>
+        </div>
+        <button id="editProfileBtn" class="btn btn-outline-light mt-3">✏ تعديل البروفايل</button>
+    </div>
+
+    <script type="module" src="total.js"></script>
+</body>
+</html>

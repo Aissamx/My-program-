@@ -1,0 +1,56 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    direction: rtl;
+    overflow-x: hidden;
+}
+
+body {
+    background: linear-gradient(135deg, #7b2ff7, #f107a3);
+    position: relative;
+}
+
+.shape {
+    position: absolute;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    animation: float 6s ease-in-out infinite;
+}
+.shape:nth-child(1) { width: 100px; height: 100px; top: 10%; left: 15%; animation-delay: 0s; }
+.shape:nth-child(2) { width: 150px; height: 150px; bottom: 20%; right: 10%; animation-delay: 2s; }
+.shape:nth-child(3) { width: 80px; height: 80px; bottom: 15%; left: 25%; animation-delay: 4s; }
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+.card {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    border: none;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    color: white;
+    z-index: 10;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 350px;
+    animation: fadeIn 1.2s ease forwards;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.btn-custom {
+    font-size: 1.1rem;
+    padding: 12px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+.btn-custom:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(255,255,255,0.3);
+}
